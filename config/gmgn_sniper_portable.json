@@ -1,0 +1,7 @@
+{
+  "package": "gmgn-sniper-portable",
+  "target": "GMGN",
+  "version": "v2.2.1",
+  "arch": "x86_64",
+  "salt": "bebbfd"
+}
